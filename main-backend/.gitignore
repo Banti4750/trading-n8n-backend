@@ -1,0 +1,51 @@
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+.nyc_output/
+
+# dotenv environment variables
+.env
+.env.*.local
+
+# Build directories
+dist/
+build/
+
+# Cache directories
+.npm/
+.vite/
+.next/
+out/
+.cache/
+webpack-cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tgz
+*.bak
+*.swp
+*.swo
+
+# Prisma
+.prisma/
+prisma/migrations/
